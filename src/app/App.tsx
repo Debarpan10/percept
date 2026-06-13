@@ -10,6 +10,7 @@ import { CheckoutPage } from "./components/CheckoutPage";
 import { OrderConfirmation } from "./components/OrderConfirmation";
 import { HomeSkeleton, CatalogSkeleton, ProductDetailSkeleton } from "./components/Skeleton";
 import { products } from "./data/products";
+import { Analytics } from "@vercel/analytics/react";
 
 export type Page = "home" | "catalog" | "product" | "cart" | "checkout" | "confirmation";
 
@@ -164,6 +165,7 @@ export default function App() {
       <CartProvider>
         <AppContent />
       </CartProvider>
+      <Analytics />
     </>
   );
 }
